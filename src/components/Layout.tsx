@@ -44,8 +44,8 @@ export default function Layout() {
                   href: "#gallery"
                 },
                 {
-                  text: "Maintenance",
-                  href: "#pricing"
+                  text: "Reels",
+                  href: "#instagram"
                 },
                 {
                   text: "About",

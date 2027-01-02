@@ -2,7 +2,6 @@ import { useRef } from "react";
 import { motion, useReducedMotion, useScroll, useTransform } from "motion/react";
 import { clsx, type ClassValue } from "clsx";
 import { twMerge } from "tailwind-merge";
-import DrawOnScroll from "@/components/animation/DrawOnScroll";
 import { MotionMedia } from "@/components/kit/Media";
 import { useWordLines } from "@/components/kit/useWordLines";
 
@@ -41,7 +40,7 @@ const StatementPlusConcept = ({
     <section
       ref={ref}
       aria-label={ariaLabel ?? label ?? "Statement"}
-      className={cn("relative z-10 overflow-hidden bg-background py-[clamp(4rem,7vw,6.5rem)] text-foreground", className)}
+      className={cn("relative z-10 overflow-hidden bg-background py-[clamp(3rem,5.5vw,4.75rem)] text-foreground", className)}
     >
       {/* Subtle architectural vertical guides & soft sage halo */}
       <div
@@ -85,7 +84,7 @@ const StatementPlusConcept = ({
         {words.length > 0 && (
           <h2
             aria-label={title}
-            className="mt-[clamp(1.75rem,3.2vw,2.75rem)] max-w-[16.5em] text-[length:clamp(2.35rem,1.25rem+4.6vw,5.4rem)] uppercase leading-[0.94] tracking-[-0.02em] [font-family:var(--font-heading)] [font-weight:var(--heading-weight)] [overflow-wrap:anywhere]"
+            className="mt-[clamp(1.25rem,2.4vw,2rem)] max-w-[14.5em] text-[length:clamp(2.65rem,1.35rem+5.4vw,6.25rem)] uppercase leading-[0.9] tracking-[-0.02em] [font-family:var(--font-heading)] [font-weight:var(--heading-weight)] [overflow-wrap:anywhere]"
           >
             <motion.div ref={wordsRef} aria-hidden="true" initial={reduce ? false : "hidden"} whileInView="show" viewport={{ once: true, amount: 0.35 }}>
               {words.flatMap((word, i) => {
@@ -120,42 +119,11 @@ const StatementPlusConcept = ({
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, amount: 0.6 }}
             transition={{ duration: 0.8, ease: EASE, delay: 0.2 }}
-            className="mt-[clamp(1.75rem,3.2vw,2.75rem)] max-w-[38rem] text-balance text-[length:var(--text-body-lg)] leading-[1.6] text-muted-foreground"
+            className="mt-[clamp(1.5rem,2.6vw,2.25rem)] max-w-[36rem] text-balance text-[length:var(--text-body-lg)] leading-[1.5] text-muted-foreground"
           >
             {description}
           </motion.p>
         )}
-
-        {/* Three-pillar editorial summary strip grounded in the practice */}
-        <motion.div
-          initial={reduce ? false : { opacity: 0, y: 16 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true, amount: 0.5 }}
-          transition={{ duration: 0.8, ease: EASE, delay: 0.25 }}
-          className="mt-[clamp(2.25rem,4vw,3.5rem)] grid w-full max-w-[54rem] grid-cols-1 divide-y divide-foreground/15 border-y border-foreground/15 sm:grid-cols-3 sm:divide-x sm:divide-y-0"
-        >
-          {[
-            { num: "01", title: "Sun & Drainage", sub: "Site study first" },
-            { num: "02", title: "Native Planting", sub: "Hardy local foliage" },
-            { num: "03", title: "Discreet Watering", sub: "Smart irrigation" },
-          ].map((pillar) => (
-            <div key={pillar.num} className="flex flex-col items-center gap-1 px-5 py-4 sm:py-5">
-              <span className="font-[family-name:var(--font-label)] text-[0.6875rem] font-semibold tracking-[0.24em] text-accent tabular-nums">
-                {pillar.num}
-              </span>
-              <p className="font-[family-name:var(--font-heading)] text-[clamp(1.25rem,1.8vw,1.6rem)] uppercase leading-tight tracking-[-0.01em]">
-                {pillar.title}
-              </p>
-              <p className="font-[family-name:var(--font-label)] text-[0.6875rem] uppercase tracking-[0.18em] text-muted-foreground">
-                {pillar.sub}
-              </p>
-            </div>
-          ))}
-        </motion.div>
-
-        <div className="mt-8 h-10 w-px">
-          <DrawOnScroll d="M0.5 0 V40" viewBox="0 0 1 40" strokeWidth={1} className="h-10 text-current opacity-45" />
-        </div>
       </div>
     </section>
   );

@@ -2,7 +2,6 @@ import HeroArchPosterMedia from "@/components/sections/hero/HeroArchPosterMedia"
 import MetricsPlusCount from "@/components/sections/metrics/MetricsPlusCount";
 import ServicesNightList from "@/components/sections/features/ServicesNightList";
 import GalleryWindowMerge from "@/components/sections/gallery/GalleryWindowMerge";
-import PricingFramedSlider from "@/components/sections/pricing/PricingFramedSlider";
 import ProcessRouteLine from "@/components/sections/features/ProcessRouteLine";
 import AboutArchCurve from "@/components/sections/about/AboutArchCurve";
 import StatementPlusConcept from "@/components/sections/statement/StatementPlusConcept";
@@ -17,7 +16,7 @@ export default function HomePage() {
       <div id="hero" data-webild-section="HeroArchPosterMedia" data-webild-section-id="HeroArchPosterMedia-1" data-section="hero" className="contents" data-scene>
         <HeroArchPosterMedia videoSrc="https://storage.googleapis.com/webild/users/user_3NXkQvzCzodOpCCunHriFsxMAuy/generated/videos/first-build-d1aa2e11-6dff-4aaa-96a7-b50a31266250-1798646146561.mp4"
           title="Seasons"
-          script="Mysuru"
+          script="Landscapers"
           labelLeft="Living architecture"
           labelRight="for every season"
           marquee={[
@@ -33,7 +32,7 @@ export default function HomePage() {
               body: "Bespoke landscape architecture, tranquil courtyards, and living vertical gardens shaped to honor sunlight, stone, and soil."
             },
             {
-              eyebrow: "Dasara 2024 Award Winner",
+              eyebrow: "7× Consecutive Dasara Award Winner",
               title: "Designed to mature",
               script: "every season",
               body: "From careful site study and native planting to smart irrigation and year-round horticultural care—outdoor rooms built to thrive."
@@ -57,8 +56,8 @@ export default function HomePage() {
               label: "Years since 2021"
             },
             {
-              value: 1,
-              label: "Dasara 2024 Award Winner"
+              value: 7,
+              label: "Consecutive Years · Dasara Award Winner"
             },
             {
               value: 2,
@@ -117,8 +116,8 @@ export default function HomePage() {
           imageSrc="https://img.b2bpic.net/free-photo/yellow-white-wooden-fence_250224-276.jpg"
           imageAlt="Yellow and white wooden fence"
           cta={{
-            text: "View care plans",
-            href: "#pricing"
+            text: "Book a site visit",
+            href: "#contact-visit-arch"
           }}
         />
       </div>
@@ -139,93 +138,6 @@ export default function HomePage() {
             description: project.description,
             media: project.media,
           }))}
-        />
-      </div>
-
-      <div id="pricing" data-webild-section="PricingFramedSlider" data-webild-section-id="PricingFramedSlider-1" data-section="pricing">
-        <PricingFramedSlider
-          title="Plans by garden type"
-          script="care"
-          items={[
-            {
-              name: "Balcony & Potted",
-              price: "From ₹2,500",
-              period: "/mo",
-              description: "Weekly nutrition and pest care for up to 25 pots, with our free Plant Replacement Guarantee.",
-              specs: [
-                {
-                  label: "Scope",
-                  value: "Up to 25 pots"
-                },
-                {
-                  label: "Care",
-                  value: "Feed & pest"
-                },
-                {
-                  label: "Guarantee",
-                  value: "Free replace"
-                }
-              ],
-              imageSrc: "https://img.b2bpic.net/free-photo/photorealistic-sustainable-garden-with-home-grown-plants_23-2151479066.jpg",
-              imageAlt: "Photorealistic sustainable garden with home grown plants",
-              cta: {
-                text: "Choose plan",
-                href: "#contact-visit-arch"
-              }
-            },
-            {
-              name: "Villa & Lawn",
-              price: "From ₹6,500",
-              period: "/mo",
-              description: "Weekly 2-person mowing, pruning, aeration, and waste removal, backed by our Plant Replacement Guarantee.",
-              specs: [
-                {
-                  label: "Scope",
-                  value: "2-person team"
-                },
-                {
-                  label: "Care",
-                  value: "Mow & aerate"
-                },
-                {
-                  label: "Guarantee",
-                  value: "Free replace"
-                }
-              ],
-              imageSrc: "https://img.b2bpic.net/free-photo/beautiful-panorama-green-city-park-dawn_1127-3213.jpg",
-              imageAlt: "Beautiful panorama of green city park at dawn",
-              cta: {
-                text: "Choose plan",
-                href: "#contact-visit-arch"
-              }
-            },
-            {
-              name: "Vertical Garden",
-              price: "₹30–₹50",
-              period: "/sq.ft/mo",
-              description: "Drip audits, timer calibration, pruning, and gap-fills, backed by our free Plant Replacement Guarantee.",
-              specs: [
-                {
-                  label: "Scope",
-                  value: "Drip & timers"
-                },
-                {
-                  label: "Care",
-                  value: "Prune & fill"
-                },
-                {
-                  label: "Guarantee",
-                  value: "Free replace"
-                }
-              ],
-              imageSrc: "https://img.b2bpic.net/free-photo/vibrant-autumn-leaves-decorate-forest-floor-generated-by-ai_188544-31014.jpg",
-              imageAlt: "Vibrant autumn leaves decorate the forest floor generated by AI",
-              cta: {
-                text: "Choose plan",
-                href: "#contact-visit-arch"
-              }
-            }
-          ]}
         />
       </div>
 
@@ -288,8 +200,8 @@ export default function HomePage() {
       <div id="statement" data-webild-section="StatementPlusConcept" data-webild-section-id="StatementPlusConcept-1" data-section="statement">
         <StatementPlusConcept
           label="The practice"
-          title="Calm outdoor rooms shaped by natural stone, layered planting, and quiet water built to mature."
-          description="Each site begins with sun paths and drainage, pairing hardy local plants with discreet watering so the garden thrives year after year."
+          title="Natural stone, layered planting, and quiet water built to endure."
+          description="Guided by sun, soil, and discreet care—every season."
         />
       </div>
 

@@ -228,7 +228,7 @@ const HeroArchPosterMedia = ({
               initial={{ opacity: 0 }}
               animate={{ opacity: 0.05 }}
               transition={{ duration: 1, delay: introDelay + 0.5 }}
-              className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 -rotate-12 whitespace-nowrap font-[family-name:var(--font-script)] text-[38vw] leading-none normal-case"
+              className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 whitespace-nowrap font-[family-name:var(--font-heading)] text-[18vw] uppercase tracking-[0.12em] leading-none"
             >
               {script}
             </motion.p>
@@ -260,7 +260,7 @@ const HeroArchPosterMedia = ({
                     initial={{ clipPath: "inset(-30% 100% -30% 0%)" }}
                     animate={{ clipPath: "inset(-30% 0% -30% 0%)" }}
                     transition={{ duration: 0.8, ease: EASE_RISE, delay: introDelay + 0.55 }}
-                    className="mt-[0.1em] self-end -rotate-6 whitespace-nowrap font-[family-name:var(--font-script)] text-[clamp(1.5rem,2.6vw,2.4rem)] leading-none normal-case"
+                    className="mt-[0.35em] self-end whitespace-nowrap font-[family-name:var(--font-heading)] text-[clamp(0.9rem,1.45vw,1.35rem)] uppercase tracking-[0.3em] leading-none opacity-90"
                   >
                     {script}
                   </motion.p>
@@ -390,7 +390,7 @@ const HeroArchPosterMedia = ({
                     initial={reduce ? false : { clipPath: "inset(-20% 100% -20% 0%)" }}
                     animate={{ clipPath: dove ? "inset(-20% 0% -20% 0%)" : "inset(-20% 100% -20% 0%)" }}
                     transition={{ duration: 0.9, ease: EASE_RISE, delay: scriptDelay - lag }}
-                    className="pointer-events-none mt-[0.1em] self-end whitespace-nowrap font-[family-name:var(--font-script)] text-[length:12.5vw] leading-none normal-case -rotate-6 lg:text-[length:calc(var(--text-display)*0.5)]"
+                    className="pointer-events-none mt-[0.28em] self-end translate-x-[0.1em] lg:translate-x-[0.35em] whitespace-nowrap font-[family-name:var(--font-heading)] text-[clamp(1.25rem,2.5vw,2.25rem)] uppercase tracking-[0.32em] leading-none text-white/95 [text-shadow:0_2px_18px_rgb(0_0_0/0.35)]"
                   >
                     {script}
                   </motion.p>
